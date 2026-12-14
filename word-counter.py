@@ -5,3 +5,9 @@ def word_counter():
 
     #Count character
     characters=len(text)
+
+    #text into lowecase then remove punctuation
+    text = text.lower()
+    cleaned_text = text.translate(
+        str.maketrans("", "", string.punctuation)
+    )
