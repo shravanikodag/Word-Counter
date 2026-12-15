@@ -1,7 +1,7 @@
 import string
 
 def word_counter():
-    text = input("Enter a paragraph")
+    text = input("Enter a paragraph: ")
 
     #Count character
 
@@ -33,3 +33,12 @@ def word_counter():
     print("TOTAL WORDS:", total)
     print("TOTAL CHARACTERS:", characters )
 
+    print("\n WORD FREQUENCY:\n",frequency_word)
+    # for word,count in frequency_word.items():
+    #     print(word,":",count)
+        
+    if frequency_word:
+        most_used = max(frequency_word, key=frequency_word.get)
+        print("Most used word: ",most_used)
+    
+word_counter()
