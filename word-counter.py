@@ -26,8 +26,6 @@ def word_counter():
         else:
             frequency_word[word]=1
 
-
-
 # DISPLAY RESULT
 
     print("TOTAL WORDS:", total)
